@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TableMint — Privacy-First Web Table to Clean Excel &amp; CSV</title>
+    <meta
+      name="description"
+      content="Extract any HTML table, modern div grid, or paginated list into zero-corruption Excel (.xlsx), CSV, and Google Sheets. 100% local in-browser. Zero tracking."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap nav">
+        <a class="logo" href="./index.html">
+          <span class="logo-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2">
+              <rect x="3" y="4" width="18" height="16" rx="3" />
+              <line x1="3" y1="9.5" x2="21" y2="9.5" />
+              <line x1="3" y1="14.5" x2="21" y2="14.5" />
+              <line x1="10" y1="9.5" x2="10" y2="20" />
+            </svg>
+          </span>
+          TableMint
+        </a>
+        <nav class="nav-links">
+          <a href="#features">Features</a>
+          <a href="#pricing">Pricing</a>
+          <a href="./privacy.html">Privacy Policy</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero wrap">
+        <span class="pill">100% Local · Zero Tracking · Zero Broad Site Permissions</span>
+        <h1>Turn any webpage table or grid into clean, zero-corruption Excel in one click.</h1>
+        <p>
+          Stop fixing mangled SKUs (<code>00412 → 412</code>), broken 16-digit IDs (<code>1.23E+15</code>),
+          and un-summable currencies. TableMint runs entirely inside Chrome's Side Panel — no accounts,
+          no floating junk buttons, and zero webpage data ever leaves your computer.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#pricing">Add to Chrome — Free</a>
+          <a class="btn btn-outline" href="#features">See How It Works</a>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <div class="wrap">
+          <h2>Built to fix every frustration with legacy table scrapers</h2>
+          <p class="section-sub">Engineered for finance teams, analysts, operations managers, e-commerce sellers, and researchers.</p>
+          <div class="grid-3">
+            <article class="card">
+              <h3>Zero Scary Install Warnings</h3>
+              <p>Uses Chrome's privacy-first <code>activeTab</code> model only. Never requests "Read and change all your data on all websites." Safe for work and corporate laptops.</p>
+            </article>
+            <article class="card">
+              <h3>Smart Excel Anti-Corruption</h3>
+              <p>Automatically keeps leading-zero SKUs and ≥12-digit IDs as text while turning ₹, $, €, £ currencies, accounting negatives <code>($500)</code>, and percentages into real summable numbers.</p>
+            </article>
+            <article class="card">
+              <h3>Modern Div Grids &amp; Click-to-Pick</h3>
+              <p>Detects standard HTML <code>&lt;table&gt;</code> (with clean <code>rowspan</code>/<code>colspan</code> unfolding), ARIA/CSS <code>&lt;div&gt;</code> grids, same-origin iframes, Shadow DOM, and repeating card lists.</p>
+            </article>
+            <article class="card">
+              <h3>Financial-Safe Multi-Page Capture</h3>
+              <p>Auto-Scroll virtualized grids, Auto-Next pagination, and a 1-click <strong>+ Append Current Page</strong> fallback — designed to preserve legitimate duplicate ledger rows.</p>
+            </article>
+            <article class="card">
+              <h3>Instant Quick Stats &amp; Live Proof</h3>
+              <p>See live Count, Sum, and Average on any numeric column plus an exact tally of leading-zero IDs and currency cells rescued before you even export.</p>
+            </article>
+            <article class="card">
+              <h3>Per-Site Local Cleanup Memory</h3>
+              <p>Hide junk action columns, rename headers, extract hidden link URLs, and save cleanup presets locally per site URL for effortless weekly exports.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing" class="section">
+        <div class="wrap">
+          <h2>Honest, anti-subscription-fatigue pricing</h2>
+          <p class="section-sub">No hidden 250-row CSV walls. No credit meters. No page caps. Pay once if you hate subscriptions.</p>
+          <div class="pricing">
+            <div class="price-box">
+              <strong>Free Forever</strong>
+              <div class="price-figure">$0</div>
+              <ul>
+                <li>Unlimited single-page rows (no 250-row cap)</li>
+                <li>HTML tables, Div grids &amp; Pick Custom List</li>
+                <li>Clean Copy for Google Sheets / Excel (TSV)</li>
+                <li>UTF-8 CSV download with formula safety</li>
+                <li>Live Quick Stats &amp; Smart type preview</li>
+              </ul>
+              <a class="btn btn-outline" href="#pricing">Install Free on Chrome</a>
+            </div>
+
+            <div class="price-box">
+              <strong>Pro Annual</strong>
+              <div class="price-figure">$19<span style="font-size:15px;font-weight:500;color:#475569">/year</span></div>
+              <ul>
+                <li>Smart Typed Excel (.xlsx) with frozen styled headers</li>
+                <li>Export All Tables into a multi-sheet .xlsx workbook</li>
+                <li>Multi-Page Pagination, Auto-Scroll &amp; Manual Stitch</li>
+                <li>Column Exclude, Rename, Type Override &amp; URL Extraction</li>
+                <li>Local Per-Site Presets + JSON &amp; Markdown export</li>
+              </ul>
+              <a class="btn btn-outline" href="#pricing">Get Pro Annual</a>
+            </div>
+
+            <div class="price-box featured">
+              <strong style="color:#065f46">Pro Lifetime · Best Value</strong>
+              <div class="price-figure">$39<span style="font-size:15px;font-weight:500;color:#065f46"> once</span></div>
+              <ul>
+                <li>Everything in Pro Annual — forever</li>
+                <li>Pay once, own forever (zero auto-renewals)</li>
+                <li>Zero cloud credits or monthly page limits</li>
+                <li>7-day offline license grace for travel/VPN work</li>
+                <li>Secure checkout &amp; tax invoicing via Dodo Payments</li>
+              </ul>
+              <a class="btn btn-primary" href="#pricing">Get Pro Lifetime</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap footer-row">
+        <span>© 2026 TableMint. Built with 100% local privacy.</span>
+        <div style="display:flex;gap:16px">
+          <a href="./privacy.html">Privacy Policy</a>
+          <a href="mailto:support@tablemint.app">Support</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
