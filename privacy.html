@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — TableMint Chrome Extension</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap nav">
+        <a class="logo" href="./index.html">
+          <span class="logo-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2">
+              <rect x="3" y="4" width="18" height="16" rx="3" />
+              <line x1="3" y1="9.5" x2="21" y2="9.5" />
+              <line x1="3" y1="14.5" x2="21" y2="14.5" />
+              <line x1="10" y1="9.5" x2="10" y2="20" />
+            </svg>
+          </span>
+          TableMint
+        </a>
+        <nav class="nav-links">
+          <a href="./index.html">Home</a>
+          <a href="./privacy.html">Privacy Policy</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="legal-doc">
+      <h1>Privacy Policy</h1>
+      <p><strong>Effective Date:</strong> December 28, 2026</p>
+
+      <p>
+        TableMint is designed from the ground up as a <strong>100% local, privacy-first Chrome extension</strong>.
+        We do not collect, store, sell, or transmit your webpage content, extracted tables, or browsing history.
+      </p>
+
+      <h2>1. Data Processing &amp; Zero Webpage Telemetry</h2>
+      <p>
+        All table detection, data typing, column cleanup, Quick Stats, CSV/TSV formatting, and Excel (<code>.xlsx</code>)
+        file generation happen strictly inside your local browser memory. TableMint does not operate any remote data
+        collection server, uses zero third-party analytics or advertising trackers, and requires no user account.
+      </p>
+
+      <h2>2. Browser Permissions Explained</h2>
+      <ul>
+        <li><strong><code>activeTab</code> &amp; <code>scripting</code>:</strong> Used strictly when you click the TableMint toolbar icon so TableMint can scan and highlight tables on the tab you are currently viewing. TableMint cannot read background tabs or browsing history.</li>
+        <li><strong><code>sidePanel</code>:</strong> Displays TableMint's preview, cleanup, and export interface alongside the active webpage.</li>
+        <li><strong><code>storage</code>:</strong> Stores your optional local per-site column cleanup presets and optional Pro license status locally inside <code>chrome.storage.local</code> (and temporary in-progress multi-page capture state in <code>chrome.storage.session</code>).</li>
+        <li><strong><code>alarms</code>:</strong> Runs a lightweight daily re-check if you have activated a Pro license key.</li>
+        <li><strong><code>optional_host_permissions</code> (On-Demand Only):</strong> Requested strictly for a single site origin—and only after you explicitly start full-page-reload multi-page capture on that site. You may revoke this temporary site permission in one click from the Multi-Page tab at any time.</li>
+      </ul>
+
+      <h2>3. Optional Pro License Verification (Dodo Payments)</h2>
+      <p>
+        If you choose to purchase TableMint Pro, checkout and global tax invoicing are handled by our Merchant of Record,
+        <strong>Dodo Payments</strong>. When you paste a license key into TableMint, the extension contacts Dodo Payments'
+        public license API (<code>https://live.dodopayments.com/licenses/*</code>) transmitting only your license key and a
+        randomly generated anonymous device label (e.g., <code>TableMint-Chrome-a1b2c3d4</code>) to activate, validate,
+        or deactivate your seat. No webpage data or personal browsing data is ever included.
+      </p>
+
+      <h2>4. Limited Use Compliance</h2>
+      <p>
+        TableMint adheres strictly to the Chrome Web Store User Data Policy, including the Limited Use requirements.
+        We never transfer user data to third parties, never use data for advertising or creditworthiness, and never
+        sell or broker user data.
+      </p>
+
+      <h2>5. Contact</h2>
+      <p>
+        Questions about privacy or data handling? Email us at
+        <a href="mailto:support@tablemint.app">support@tablemint.app</a>.
+      </p>
+    </main>
+
+    <footer>
+      <div class="wrap footer-row">
+        <span>© 2026 TableMint</span>
+        <a href="./index.html">Back to Home</a>
+      </div>
+    </footer>
+  </body>
+</html>
